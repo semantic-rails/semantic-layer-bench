@@ -1,0 +1,94 @@
+{
+  "schema_version": "semantic-layer-bench-v1",
+  "benchmark": "dbt_labs_acme_insurance",
+  "source_repo": "https://github.com/dbt-labs/semantic-layer-llm-benchmarking",
+  "n_tasks": 11,
+  "n_tables": 29,
+  "model": "gpt-6.3-astra (reasoning effort: high)",
+  "notes": [
+    "Each arm had nine exact matches. The other two answers per arm were checked using table values and prose. These cases are outside the blinded review count. See RUBRIC.md."
+  ],
+  "arms": [
+    {
+      "arm": "sr042",
+      "display_name": "Semantic Rails 0.4.2",
+      "counted": 11,
+      "exact_match": 9,
+      "effective_right": 11,
+      "effective_rate": 1.0,
+      "median_query_wall_s": 21.3,
+      "median_query_tokens": 62603,
+      "build_wall_s": 439.5,
+      "build_tokens": 3315929,
+      "source_loc": 489,
+      "package_kb": 24.8,
+      "query_tool_errors": {
+        "queries": 11,
+        "total_calls": 107,
+        "total_errors": 0,
+        "error_rate": 0.0,
+        "median_errors_per_query": 0,
+        "p90_errors_per_query": 0
+      },
+      "non_exact_breakdown": {
+        "automatic_value_match": 1,
+        "other_equivalent": 1
+      }
+    },
+    {
+      "arm": "metricflow",
+      "display_name": "dbt MetricFlow 0.212.7",
+      "counted": 11,
+      "exact_match": 9,
+      "effective_right": 11,
+      "effective_rate": 1.0,
+      "median_query_wall_s": 34.9,
+      "median_query_tokens": 89260,
+      "build_wall_s": 731.4,
+      "build_tokens": 2988053,
+      "source_loc": 750,
+      "package_kb": 1952.1,
+      "query_tool_errors": {
+        "queries": 11,
+        "total_calls": 100,
+        "total_errors": 1,
+        "error_rate": 0.01,
+        "median_errors_per_query": 0,
+        "p90_errors_per_query": 0
+      },
+      "non_exact_breakdown": {
+        "automatic_value_match": 0,
+        "other_equivalent": 2
+      }
+    },
+    {
+      "arm": "rawsql",
+      "display_name": "RawSQL (ungoverned reference)",
+      "counted": 11,
+      "exact_match": 9,
+      "effective_right": 11,
+      "effective_rate": 1.0,
+      "median_query_wall_s": 24.4,
+      "median_query_tokens": 61360,
+      "build_wall_s": null,
+      "build_tokens": null,
+      "source_loc": null,
+      "package_kb": null,
+      "query_tool_errors": {
+        "queries": 11,
+        "total_calls": 77,
+        "total_errors": 0,
+        "error_rate": 0.0,
+        "median_errors_per_query": 0,
+        "p90_errors_per_query": 0
+      },
+      "non_exact_breakdown": {
+        "automatic_value_match": 1,
+        "other_equivalent": 1
+      }
+    }
+  ],
+  "service_tier_configured": "default",
+  "service_tier_observed": null,
+  "query_tool_errors_definition": "Explicit error flags divided by recorded query-phase events, including discovery. See RELIABILITY.md."
+}

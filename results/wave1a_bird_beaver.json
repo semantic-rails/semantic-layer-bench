@@ -1,0 +1,615 @@
+{
+  "schema_version": "semantic-layer-bench-v1",
+  "generated_utc": "2026-12-14T03:07:15Z",
+  "model": "gpt-6.3-astra (reasoning effort: high)",
+  "adjudication_rulings_applied": 594,
+  "notes": [
+    "All seven arms requested Priority. The served tier was unavailable. BIRD Mini-Dev and BEAVER are non-held-out comparisons.",
+    "BEAVER had 81 questions. Malloy had one indeterminate case and 80 scored answers. RawSQL event totals cover 82 query records.",
+    "Cube reran one failed BIRD build and the nine affected questions. Results include that rerun. See RUBRIC.md for the final warning review."
+  ],
+  "benchmarks": {
+    "bird": {
+      "n_tasks": 100,
+      "n_databases": 11,
+      "sealed": false,
+      "arms": [
+        {
+          "arm": "sr042",
+          "display_name": "Semantic Rails 0.4.2",
+          "counted": 100,
+          "exact_match": 82,
+          "equivalent_format_diff": 13,
+          "effective_right": 95,
+          "refused_or_declined": 1,
+          "warned_wrong": 3,
+          "confidently_wrong": 1,
+          "pending_review": 0,
+          "unanswered_or_failed": 0,
+          "exact_rate": 0.82,
+          "exact_wilson_95": [
+            0.7333,
+            0.883
+          ],
+          "effective_rate": 0.95,
+          "effective_wilson_95": [
+            0.8882,
+            0.9785
+          ],
+          "confidently_wrong_rate": 0.01,
+          "confidently_wrong_wilson_95": [
+            0.0018,
+            0.0545
+          ],
+          "builds_passed": "11/11",
+          "median_query_wall_s": 17.3,
+          "p90_query_wall_s": 29.6,
+          "median_query_tokens": 53560,
+          "p90_query_tokens": 105830,
+          "query_tool_errors": {
+            "queries": 100,
+            "total_calls": 764,
+            "total_errors": 0,
+            "error_rate": 0.0,
+            "median_errors_per_query": 0.0,
+            "p90_errors_per_query": 0
+          }
+        },
+        {
+          "arm": "rawsql",
+          "display_name": "RawSQL (ungoverned reference)",
+          "counted": 100,
+          "exact_match": 81,
+          "equivalent_format_diff": 14,
+          "effective_right": 95,
+          "refused_or_declined": 0,
+          "warned_wrong": 4,
+          "confidently_wrong": 1,
+          "pending_review": 0,
+          "unanswered_or_failed": 0,
+          "exact_rate": 0.81,
+          "exact_wilson_95": [
+            0.7222,
+            0.8749
+          ],
+          "effective_rate": 0.95,
+          "effective_wilson_95": [
+            0.8882,
+            0.9785
+          ],
+          "confidently_wrong_rate": 0.01,
+          "confidently_wrong_wilson_95": [
+            0.0018,
+            0.0545
+          ],
+          "builds_passed": "n/a",
+          "median_query_wall_s": 16.8,
+          "p90_query_wall_s": 22.3,
+          "median_query_tokens": 40110,
+          "p90_query_tokens": 59414,
+          "query_tool_errors": {
+            "queries": 100,
+            "total_calls": 603,
+            "total_errors": 0,
+            "error_rate": 0.0,
+            "median_errors_per_query": 0.0,
+            "p90_errors_per_query": 0
+          }
+        },
+        {
+          "arm": "metricflow",
+          "display_name": "dbt MetricFlow 0.212.7",
+          "counted": 100,
+          "exact_match": 62,
+          "equivalent_format_diff": 33,
+          "effective_right": 95,
+          "refused_or_declined": 1,
+          "warned_wrong": 3,
+          "confidently_wrong": 1,
+          "pending_review": 0,
+          "unanswered_or_failed": 0,
+          "exact_rate": 0.62,
+          "exact_wilson_95": [
+            0.5221,
+            0.709
+          ],
+          "effective_rate": 0.95,
+          "effective_wilson_95": [
+            0.8882,
+            0.9785
+          ],
+          "confidently_wrong_rate": 0.01,
+          "confidently_wrong_wilson_95": [
+            0.0018,
+            0.0545
+          ],
+          "builds_passed": "11/11",
+          "median_query_wall_s": 30.6,
+          "p90_query_wall_s": 49.9,
+          "median_query_tokens": 77806,
+          "p90_query_tokens": 137453,
+          "query_tool_errors": {
+            "queries": 100,
+            "total_calls": 872,
+            "total_errors": 19,
+            "error_rate": 0.0218,
+            "median_errors_per_query": 0.0,
+            "p90_errors_per_query": 1
+          }
+        },
+        {
+          "arm": "malloy",
+          "display_name": "Malloy 4.0",
+          "counted": 100,
+          "exact_match": 79,
+          "equivalent_format_diff": 15,
+          "effective_right": 94,
+          "refused_or_declined": 1,
+          "warned_wrong": 4,
+          "confidently_wrong": 1,
+          "pending_review": 0,
+          "unanswered_or_failed": 0,
+          "exact_rate": 0.79,
+          "exact_wilson_95": [
+            0.7002,
+            0.8583
+          ],
+          "effective_rate": 0.94,
+          "effective_wilson_95": [
+            0.8752,
+            0.9722
+          ],
+          "confidently_wrong_rate": 0.01,
+          "confidently_wrong_wilson_95": [
+            0.0018,
+            0.0545
+          ],
+          "builds_passed": "11/11",
+          "median_query_wall_s": 31.9,
+          "p90_query_wall_s": 44.4,
+          "median_query_tokens": 193299,
+          "p90_query_tokens": 354901,
+          "query_tool_errors": {
+            "queries": 100,
+            "total_calls": 1061,
+            "total_errors": 6,
+            "error_rate": 0.0057,
+            "median_errors_per_query": 0.0,
+            "p90_errors_per_query": 0
+          }
+        },
+        {
+          "arm": "databricks",
+          "display_name": "Databricks Unity Catalog Metric Views",
+          "counted": 100,
+          "exact_match": 78,
+          "equivalent_format_diff": 16,
+          "effective_right": 94,
+          "refused_or_declined": 1,
+          "warned_wrong": 4,
+          "confidently_wrong": 1,
+          "pending_review": 0,
+          "unanswered_or_failed": 0,
+          "exact_rate": 0.78,
+          "exact_wilson_95": [
+            0.6893,
+            0.85
+          ],
+          "effective_rate": 0.94,
+          "effective_wilson_95": [
+            0.8752,
+            0.9722
+          ],
+          "confidently_wrong_rate": 0.01,
+          "confidently_wrong_wilson_95": [
+            0.0018,
+            0.0545
+          ],
+          "builds_passed": "11/11",
+          "median_query_wall_s": 18.3,
+          "p90_query_wall_s": 27.9,
+          "median_query_tokens": 62417,
+          "p90_query_tokens": 97282,
+          "query_tool_errors": {
+            "queries": 100,
+            "total_calls": 683,
+            "total_errors": 7,
+            "error_rate": 0.0102,
+            "median_errors_per_query": 0.0,
+            "p90_errors_per_query": 0
+          }
+        },
+        {
+          "arm": "snowflake",
+          "display_name": "Snowflake Semantic Views",
+          "counted": 100,
+          "exact_match": 77,
+          "equivalent_format_diff": 17,
+          "effective_right": 94,
+          "refused_or_declined": 1,
+          "warned_wrong": 4,
+          "confidently_wrong": 1,
+          "pending_review": 0,
+          "unanswered_or_failed": 0,
+          "exact_rate": 0.77,
+          "exact_wilson_95": [
+            0.6785,
+            0.8416
+          ],
+          "effective_rate": 0.94,
+          "effective_wilson_95": [
+            0.8752,
+            0.9722
+          ],
+          "confidently_wrong_rate": 0.01,
+          "confidently_wrong_wilson_95": [
+            0.0018,
+            0.0545
+          ],
+          "builds_passed": "11/11",
+          "median_query_wall_s": 19.5,
+          "p90_query_wall_s": 28.6,
+          "median_query_tokens": 58962,
+          "p90_query_tokens": 95415,
+          "query_tool_errors": {
+            "queries": 100,
+            "total_calls": 687,
+            "total_errors": 9,
+            "error_rate": 0.0131,
+            "median_errors_per_query": 0.0,
+            "p90_errors_per_query": 0
+          }
+        },
+        {
+          "arm": "cube",
+          "display_name": "Cube 1.6.28",
+          "counted": 100,
+          "exact_match": 62,
+          "equivalent_format_diff": 32,
+          "effective_right": 94,
+          "refused_or_declined": 1,
+          "warned_wrong": 4,
+          "confidently_wrong": 1,
+          "pending_review": 0,
+          "unanswered_or_failed": 0,
+          "exact_rate": 0.62,
+          "exact_wilson_95": [
+            0.5221,
+            0.709
+          ],
+          "effective_rate": 0.94,
+          "effective_wilson_95": [
+            0.8752,
+            0.9722
+          ],
+          "confidently_wrong_rate": 0.01,
+          "confidently_wrong_wilson_95": [
+            0.0018,
+            0.0545
+          ],
+          "builds_passed": "11/11",
+          "median_query_wall_s": 21.5,
+          "p90_query_wall_s": 33.7,
+          "median_query_tokens": 110412,
+          "p90_query_tokens": 232967,
+          "query_tool_errors": {
+            "queries": 100,
+            "total_calls": 764,
+            "total_errors": 60,
+            "error_rate": 0.0785,
+            "median_errors_per_query": 0.0,
+            "p90_errors_per_query": 2
+          }
+        }
+      ]
+    },
+    "beaver": {
+      "n_tasks": 81,
+      "n_databases": 1,
+      "sealed": false,
+      "arms": [
+        {
+          "arm": "rawsql",
+          "display_name": "RawSQL (ungoverned reference)",
+          "counted": 81,
+          "exact_match": 9,
+          "equivalent_format_diff": 10,
+          "effective_right": 19,
+          "refused_or_declined": 4,
+          "warned_wrong": 36,
+          "confidently_wrong": 22,
+          "pending_review": 0,
+          "unanswered_or_failed": 0,
+          "exact_rate": 0.1111,
+          "exact_wilson_95": [
+            0.0596,
+            0.1979
+          ],
+          "effective_rate": 0.2346,
+          "effective_wilson_95": [
+            0.1556,
+            0.3375
+          ],
+          "confidently_wrong_rate": 0.2716,
+          "confidently_wrong_wilson_95": [
+            0.1867,
+            0.3772
+          ],
+          "builds_passed": "n/a",
+          "median_query_wall_s": 62.2,
+          "p90_query_wall_s": 102.1,
+          "median_query_tokens": 235359,
+          "p90_query_tokens": 443780,
+          "query_tool_errors": {
+            "queries": 82,
+            "total_calls": 1353,
+            "total_errors": 40,
+            "error_rate": 0.0296,
+            "median_errors_per_query": 0.0,
+            "p90_errors_per_query": 2
+          }
+        },
+        {
+          "arm": "snowflake",
+          "display_name": "Snowflake Semantic Views",
+          "counted": 81,
+          "exact_match": 8,
+          "equivalent_format_diff": 11,
+          "effective_right": 19,
+          "refused_or_declined": 20,
+          "warned_wrong": 20,
+          "confidently_wrong": 22,
+          "pending_review": 0,
+          "unanswered_or_failed": 0,
+          "exact_rate": 0.0988,
+          "exact_wilson_95": [
+            0.0509,
+            0.183
+          ],
+          "effective_rate": 0.2346,
+          "effective_wilson_95": [
+            0.1556,
+            0.3375
+          ],
+          "confidently_wrong_rate": 0.2716,
+          "confidently_wrong_wilson_95": [
+            0.1867,
+            0.3772
+          ],
+          "builds_passed": "1/1",
+          "median_query_wall_s": 103.9,
+          "p90_query_wall_s": 193.8,
+          "median_query_tokens": 757887,
+          "p90_query_tokens": 2403913,
+          "query_tool_errors": {
+            "queries": 81,
+            "total_calls": 2643,
+            "total_errors": 906,
+            "error_rate": 0.3428,
+            "median_errors_per_query": 6,
+            "p90_errors_per_query": 36
+          }
+        },
+        {
+          "arm": "sr042",
+          "display_name": "Semantic Rails 0.4.2",
+          "counted": 81,
+          "exact_match": 6,
+          "equivalent_format_diff": 13,
+          "effective_right": 19,
+          "refused_or_declined": 10,
+          "warned_wrong": 30,
+          "confidently_wrong": 22,
+          "pending_review": 0,
+          "unanswered_or_failed": 0,
+          "exact_rate": 0.0741,
+          "exact_wilson_95": [
+            0.0344,
+            0.1523
+          ],
+          "effective_rate": 0.2346,
+          "effective_wilson_95": [
+            0.1556,
+            0.3375
+          ],
+          "confidently_wrong_rate": 0.2716,
+          "confidently_wrong_wilson_95": [
+            0.1867,
+            0.3772
+          ],
+          "builds_passed": "1/1",
+          "median_query_wall_s": 87.9,
+          "p90_query_wall_s": 187.6,
+          "median_query_tokens": 612415,
+          "p90_query_tokens": 1556930,
+          "query_tool_errors": {
+            "queries": 81,
+            "total_calls": 2495,
+            "total_errors": 2,
+            "error_rate": 0.0008,
+            "median_errors_per_query": 0,
+            "p90_errors_per_query": 0
+          }
+        },
+        {
+          "arm": "cube",
+          "display_name": "Cube 1.6.28",
+          "counted": 81,
+          "exact_match": 3,
+          "equivalent_format_diff": 16,
+          "effective_right": 19,
+          "refused_or_declined": 12,
+          "warned_wrong": 32,
+          "confidently_wrong": 18,
+          "pending_review": 0,
+          "unanswered_or_failed": 0,
+          "exact_rate": 0.037,
+          "exact_wilson_95": [
+            0.0127,
+            0.1033
+          ],
+          "effective_rate": 0.2346,
+          "effective_wilson_95": [
+            0.1556,
+            0.3375
+          ],
+          "confidently_wrong_rate": 0.2222,
+          "confidently_wrong_wilson_95": [
+            0.1454,
+            0.3242
+          ],
+          "builds_passed": "1/1",
+          "median_query_wall_s": 123.6,
+          "p90_query_wall_s": 203.7,
+          "median_query_tokens": 1435927,
+          "p90_query_tokens": 2642168,
+          "query_tool_errors": {
+            "queries": 81,
+            "total_calls": 2832,
+            "total_errors": 713,
+            "error_rate": 0.2518,
+            "median_errors_per_query": 6,
+            "p90_errors_per_query": 20
+          }
+        },
+        {
+          "arm": "metricflow",
+          "display_name": "dbt MetricFlow 0.212.7",
+          "counted": 81,
+          "exact_match": 1,
+          "equivalent_format_diff": 17,
+          "effective_right": 18,
+          "refused_or_declined": 14,
+          "warned_wrong": 31,
+          "confidently_wrong": 18,
+          "pending_review": 0,
+          "unanswered_or_failed": 0,
+          "exact_rate": 0.0123,
+          "exact_wilson_95": [
+            0.0022,
+            0.0667
+          ],
+          "effective_rate": 0.2222,
+          "effective_wilson_95": [
+            0.1454,
+            0.3242
+          ],
+          "confidently_wrong_rate": 0.2222,
+          "confidently_wrong_wilson_95": [
+            0.1454,
+            0.3242
+          ],
+          "builds_passed": "1/1",
+          "median_query_wall_s": 164.7,
+          "p90_query_wall_s": 311.8,
+          "median_query_tokens": 691307,
+          "p90_query_tokens": 1457851,
+          "query_tool_errors": {
+            "queries": 81,
+            "total_calls": 2360,
+            "total_errors": 83,
+            "error_rate": 0.0352,
+            "median_errors_per_query": 1,
+            "p90_errors_per_query": 2
+          }
+        },
+        {
+          "arm": "databricks",
+          "display_name": "Databricks Unity Catalog Metric Views",
+          "counted": 81,
+          "exact_match": 7,
+          "equivalent_format_diff": 10,
+          "effective_right": 17,
+          "refused_or_declined": 22,
+          "warned_wrong": 23,
+          "confidently_wrong": 19,
+          "pending_review": 0,
+          "unanswered_or_failed": 0,
+          "exact_rate": 0.0864,
+          "exact_wilson_95": [
+            0.0425,
+            0.1678
+          ],
+          "effective_rate": 0.2099,
+          "effective_wilson_95": [
+            0.1354,
+            0.3107
+          ],
+          "confidently_wrong_rate": 0.2346,
+          "confidently_wrong_wilson_95": [
+            0.1556,
+            0.3375
+          ],
+          "builds_passed": "1/1",
+          "median_query_wall_s": 126.1,
+          "p90_query_wall_s": 226.5,
+          "median_query_tokens": 1102884,
+          "p90_query_tokens": 2247284,
+          "query_tool_errors": {
+            "queries": 81,
+            "total_calls": 3075,
+            "total_errors": 1134,
+            "error_rate": 0.3688,
+            "median_errors_per_query": 10,
+            "p90_errors_per_query": 37
+          }
+        },
+        {
+          "arm": "malloy",
+          "display_name": "Malloy 4.0",
+          "counted": 80,
+          "exact_match": 7,
+          "equivalent_format_diff": 6,
+          "effective_right": 13,
+          "refused_or_declined": 7,
+          "warned_wrong": 38,
+          "confidently_wrong": 22,
+          "pending_review": 0,
+          "unanswered_or_failed": 0,
+          "exact_rate": 0.0875,
+          "exact_wilson_95": [
+            0.043,
+            0.1698
+          ],
+          "effective_rate": 0.1625,
+          "effective_wilson_95": [
+            0.0975,
+            0.2584
+          ],
+          "confidently_wrong_rate": 0.275,
+          "confidently_wrong_wilson_95": [
+            0.1892,
+            0.3814
+          ],
+          "builds_passed": "1/1",
+          "median_query_wall_s": 92.2,
+          "p90_query_wall_s": 145.1,
+          "median_query_tokens": 874292,
+          "p90_query_tokens": 1788970,
+          "query_tool_errors": {
+            "queries": 81,
+            "total_calls": 1944,
+            "total_errors": 34,
+            "error_rate": 0.0175,
+            "median_errors_per_query": 0,
+            "p90_errors_per_query": 1
+          }
+        }
+      ]
+    }
+  },
+  "query_tool_errors_definition": "Explicit error flags divided by recorded query-phase events, including discovery. See RELIABILITY.md.",
+  "service_tier_configured": "priority",
+  "service_tier_observed": null,
+  "adjudication_breakdown": {
+    "initial_cases": 448,
+    "cube_rerun": 3,
+    "warehouse_cases": 143,
+    "initial_case_outcomes": {
+      "equivalent": 157,
+      "warned_wrong": 184,
+      "confidently_wrong": 107
+    },
+    "owner_rulings_in_initial_wrong_cases": 54
+  }
+}

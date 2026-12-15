@@ -1,0 +1,229 @@
+{
+  "schema_version": "semantic-layer-bench-v1",
+  "benchmarks": {
+    "bird": {
+      "sr042": {
+        "display_name": "Semantic Rails 0.4.2",
+        "databases": 11,
+        "median_source_loc": 344,
+        "total_source_loc": 3663,
+        "median_source_kb": 18.7,
+        "median_package_kb": 18.7
+      },
+      "snowflake": {
+        "display_name": "Snowflake Semantic Views",
+        "databases": 11,
+        "median_source_loc": 241,
+        "total_source_loc": 3215,
+        "median_source_kb": 24.3,
+        "median_package_kb": 24.3
+      },
+      "databricks": {
+        "display_name": "Databricks Unity Catalog Metric Views",
+        "databases": 11,
+        "median_source_loc": 648,
+        "total_source_loc": 7263,
+        "median_source_kb": 31.9,
+        "median_package_kb": 31.9
+      },
+      "cube": {
+        "display_name": "Cube 1.6.28",
+        "databases": 11,
+        "median_source_loc": 519,
+        "total_source_loc": 6556,
+        "median_source_kb": 30.5,
+        "median_package_kb": 39.3
+      },
+      "malloy": {
+        "display_name": "Malloy 4.0",
+        "databases": 11,
+        "median_source_loc": 659,
+        "total_source_loc": 7045,
+        "median_source_kb": 29.8,
+        "median_package_kb": 39.6
+      },
+      "metricflow": {
+        "display_name": "dbt MetricFlow 0.212.7",
+        "databases": 11,
+        "median_source_loc": 496,
+        "total_source_loc": 5570,
+        "median_source_kb": 29.1,
+        "median_package_kb": 1523.7
+      }
+    },
+    "beaver": {
+      "sr042": {
+        "display_name": "Semantic Rails 0.4.2",
+        "databases": 1,
+        "median_source_loc": 882,
+        "total_source_loc": 882,
+        "median_source_kb": 79.1,
+        "median_package_kb": 79.1
+      },
+      "snowflake": {
+        "display_name": "Snowflake Semantic Views",
+        "databases": 1,
+        "median_source_loc": 2233,
+        "total_source_loc": 2233,
+        "median_source_kb": 148.4,
+        "median_package_kb": 148.4
+      },
+      "databricks": {
+        "display_name": "Databricks Unity Catalog Metric Views",
+        "databases": 1,
+        "median_source_loc": 2309,
+        "total_source_loc": 2309,
+        "median_source_kb": 124.7,
+        "median_package_kb": 124.7
+      },
+      "cube": {
+        "display_name": "Cube 1.6.28",
+        "databases": 1,
+        "median_source_loc": 676,
+        "total_source_loc": 676,
+        "median_source_kb": 81.8,
+        "median_package_kb": 94.1
+      },
+      "malloy": {
+        "display_name": "Malloy 4.0",
+        "databases": 1,
+        "median_source_loc": 1723,
+        "total_source_loc": 1723,
+        "median_source_kb": 89.9,
+        "median_package_kb": 113.6
+      },
+      "metricflow": {
+        "display_name": "dbt MetricFlow 0.212.7",
+        "databases": 1,
+        "median_source_loc": 1620,
+        "total_source_loc": 1620,
+        "median_source_kb": 102.3,
+        "median_package_kb": 4453.9
+      }
+    },
+    "livesqlbench": {
+      "sr042": {
+        "display_name": "Semantic Rails 0.4.2",
+        "databases": 18,
+        "median_source_loc": 551,
+        "total_source_loc": 10119,
+        "median_source_kb": 37.3,
+        "median_package_kb": 37.3
+      },
+      "snowflake": {
+        "display_name": "Snowflake Semantic Views",
+        "databases": 18,
+        "median_source_loc": 547,
+        "total_source_loc": 9766,
+        "median_source_kb": 49.2,
+        "median_package_kb": 49.2
+      },
+      "databricks": {
+        "display_name": "Databricks Unity Catalog Metric Views",
+        "databases": 18,
+        "median_source_loc": 1164,
+        "total_source_loc": 21052,
+        "median_source_kb": 52.9,
+        "median_package_kb": 52.9
+      },
+      "cube": {
+        "display_name": "Cube 1.6.28",
+        "databases": 18,
+        "median_source_loc": 502,
+        "total_source_loc": 9627,
+        "median_source_kb": 37.0,
+        "median_package_kb": 48.7
+      },
+      "malloy": {
+        "display_name": "Malloy 4.0",
+        "databases": 18,
+        "median_source_loc": 1001,
+        "total_source_loc": 17735,
+        "median_source_kb": 53.0,
+        "median_package_kb": 66.2
+      },
+      "metricflow": {
+        "display_name": "dbt MetricFlow 0.212.7",
+        "databases": 18,
+        "median_source_loc": 798,
+        "total_source_loc": 14579,
+        "median_source_kb": 56.9,
+        "median_package_kb": 2421.9
+      }
+    },
+    "dbt_acme": {
+      "sr042": {
+        "display_name": "Semantic Rails 0.4.2",
+        "databases": 1,
+        "median_source_loc": 489,
+        "total_source_loc": 489,
+        "median_source_kb": 24.8,
+        "median_package_kb": 24.8
+      },
+      "metricflow": {
+        "display_name": "dbt MetricFlow 0.212.7",
+        "databases": 1,
+        "median_source_loc": 750,
+        "total_source_loc": 750,
+        "median_source_kb": 45.4,
+        "median_package_kb": 1952.1
+      }
+    },
+    "cube_contoso": {
+      "sr042": {
+        "display_name": "Semantic Rails 0.4.2",
+        "databases": 1,
+        "median_source_loc": 535,
+        "total_source_loc": 535,
+        "median_source_kb": 31.6,
+        "median_package_kb": 31.6
+      },
+      "cube": {
+        "display_name": "Cube 1.6.28",
+        "databases": 1,
+        "median_source_loc": 555,
+        "total_source_loc": 555,
+        "median_source_kb": 37.6,
+        "median_package_kb": 52.5
+      }
+    }
+  },
+  "wave1_30db_totals": {
+    "sr042": {
+      "display_name": "Semantic Rails 0.4.2",
+      "databases": 30,
+      "total_source_loc": 14664,
+      "ratio_vs_sr042": 1.0
+    },
+    "snowflake": {
+      "display_name": "Snowflake Semantic Views",
+      "databases": 30,
+      "total_source_loc": 15214,
+      "ratio_vs_sr042": 1.04
+    },
+    "databricks": {
+      "display_name": "Databricks Unity Catalog Metric Views",
+      "databases": 30,
+      "total_source_loc": 30624,
+      "ratio_vs_sr042": 2.09
+    },
+    "cube": {
+      "display_name": "Cube 1.6.28",
+      "databases": 30,
+      "total_source_loc": 16859,
+      "ratio_vs_sr042": 1.15
+    },
+    "malloy": {
+      "display_name": "Malloy 4.0",
+      "databases": 30,
+      "total_source_loc": 26503,
+      "ratio_vs_sr042": 1.81
+    },
+    "metricflow": {
+      "display_name": "dbt MetricFlow 0.212.7",
+      "databases": 30,
+      "total_source_loc": 21769,
+      "ratio_vs_sr042": 1.48
+    }
+  }
+}

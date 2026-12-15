@@ -1,0 +1,168 @@
+{
+  "schema_version": "semantic-layer-bench-v1",
+  "generated_utc": "2026-12-14T23:40:12Z",
+  "benchmark": "cube_contoso_retail_dw",
+  "source_repo": "https://github.com/cubedevinc/semantic-layer-benchmark",
+  "data_source": "Microsoft ContosoRetailDW (25 tables, 34.3M rows, 595.6 MB DuckDB)",
+  "n_tasks": 96,
+  "n_tasks_upstream": 100,
+  "excluded_tasks": [
+    "contoso_021 (more than 50,000 rows)",
+    "contoso_029 (empty result)",
+    "contoso_033 (excluded by Cube for the ClickHouse memory limit)",
+    "contoso_039 (empty result)"
+  ],
+  "model": "gpt-6.3-astra (reasoning effort: high)",
+  "adjudication_rulings_applied": 190,
+  "notes": [
+    "All arms used 25 tables and the same evidence. The rebuilt database contains 34,326,475 rows.",
+    "Reference replays covered 20 Cube sessions with numeric differences within one part per million and one RawSQL session with a truncated preview. See RUBRIC.md.",
+    "Build time and tokens describe completed builds. Two earlier Semantic Rails infrastructure attempts are excluded. The completed Semantic Rails build used 10 GiB RAM."
+  ],
+  "arms": [
+    {
+      "arm": "sr042",
+      "display_name": "Semantic Rails 0.4.2",
+      "counted": 96,
+      "exact_match": 25,
+      "equivalent_format_diff": 44,
+      "effective_right": 69,
+      "refused_or_declined": 1,
+      "warned_wrong": 19,
+      "confidently_wrong": 7,
+      "pending_review": 0,
+      "unanswered_or_failed": 0,
+      "exact_rate": 0.2604,
+      "exact_wilson_95": [
+        0.1831,
+        0.3562
+      ],
+      "effective_rate": 0.7188,
+      "effective_wilson_95": [
+        0.6217,
+        0.7989
+      ],
+      "confidently_wrong_rate": 0.0729,
+      "confidently_wrong_wilson_95": [
+        0.0358,
+        0.1429
+      ],
+      "builds_passed": "1/1",
+      "median_query_wall_s": 33.7,
+      "p90_query_wall_s": 95.7,
+      "median_query_tokens": 86155,
+      "p90_query_tokens": 217815,
+      "query_tool_errors": {
+        "queries": 96,
+        "total_calls": 1031,
+        "total_errors": 0,
+        "error_rate": 0.0,
+        "median_errors_per_query": 0.0,
+        "p90_errors_per_query": 0
+      },
+      "mean_query_wall_s": 47.0,
+      "mean_query_tokens": 128461,
+      "build_wall_s": 678.5,
+      "build_tokens": 3796041,
+      "source_loc": 535,
+      "package_kb": 31.6
+    },
+    {
+      "arm": "cube",
+      "display_name": "Cube 1.6.28",
+      "counted": 96,
+      "exact_match": 27,
+      "equivalent_format_diff": 42,
+      "effective_right": 69,
+      "refused_or_declined": 3,
+      "warned_wrong": 17,
+      "confidently_wrong": 7,
+      "pending_review": 0,
+      "unanswered_or_failed": 0,
+      "exact_rate": 0.2812,
+      "exact_wilson_95": [
+        0.2011,
+        0.3783
+      ],
+      "effective_rate": 0.7188,
+      "effective_wilson_95": [
+        0.6217,
+        0.7989
+      ],
+      "confidently_wrong_rate": 0.0729,
+      "confidently_wrong_wilson_95": [
+        0.0358,
+        0.1429
+      ],
+      "builds_passed": "1/1",
+      "median_query_wall_s": 36.3,
+      "p90_query_wall_s": 114.9,
+      "median_query_tokens": 204409,
+      "p90_query_tokens": 634078,
+      "query_tool_errors": {
+        "queries": 96,
+        "total_calls": 1118,
+        "total_errors": 241,
+        "error_rate": 0.2156,
+        "median_errors_per_query": 1.0,
+        "p90_errors_per_query": 8
+      },
+      "mean_query_wall_s": 52.9,
+      "mean_query_tokens": 296453,
+      "build_wall_s": 706.3,
+      "build_tokens": 3407159,
+      "source_loc": 555,
+      "package_kb": 52.5
+    },
+    {
+      "arm": "rawsql",
+      "display_name": "RawSQL (ungoverned reference)",
+      "counted": 96,
+      "exact_match": 26,
+      "equivalent_format_diff": 45,
+      "effective_right": 71,
+      "refused_or_declined": 1,
+      "warned_wrong": 18,
+      "confidently_wrong": 6,
+      "pending_review": 0,
+      "unanswered_or_failed": 0,
+      "exact_rate": 0.2708,
+      "exact_wilson_95": [
+        0.192,
+        0.3673
+      ],
+      "effective_rate": 0.7396,
+      "effective_wilson_95": [
+        0.6438,
+        0.8169
+      ],
+      "confidently_wrong_rate": 0.0625,
+      "confidently_wrong_wilson_95": [
+        0.029,
+        0.1297
+      ],
+      "builds_passed": "n/a",
+      "median_query_wall_s": 30.6,
+      "p90_query_wall_s": 51.6,
+      "median_query_tokens": 65434,
+      "p90_query_tokens": 106333,
+      "query_tool_errors": {
+        "queries": 96,
+        "total_calls": 718,
+        "total_errors": 3,
+        "error_rate": 0.0042,
+        "median_errors_per_query": 0.0,
+        "p90_errors_per_query": 0
+      },
+      "mean_query_wall_s": 33.3,
+      "mean_query_tokens": 68911,
+      "build_wall_s": null,
+      "build_tokens": null,
+      "source_loc": null,
+      "package_kb": null
+    }
+  ],
+  "service_tier_configured": "default",
+  "service_tier_observed": null,
+  "query_tool_errors_definition": "Explicit error flags divided by recorded query-phase events, including discovery. See RELIABILITY.md."
+}
