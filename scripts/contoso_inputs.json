@@ -1,0 +1,135 @@
+{
+  "revision": "4c37310f9fae65255f6d0015475b430ceea3ab1f",
+  "inputs": {
+    "text_to_sql_benchmark.json": "0a01f33a9699b610af44e69ae57211359666e236b97c30c6d8292de48c34860c",
+    "fixtures/retail_schema.sql": "17b77c6f1863a61e28f0c8efb2aad5c0792d2e009c260af5d4105a3532bbb236",
+    "fixtures/semantic_layer.md": "5798844c73c782cf0ca5bd1e330bd5f723542dba78315a6ce4f25a4be2d12227"
+  },
+  "tables": {
+    "DimAccount": {
+      "rows": 24,
+      "sha256": "be54a1a19bb350ff2e437c1015a217380c48e549ecf25efb3e6769d8885da043",
+      "raw_columns": "AccountKey, ParentAccountKey, AccountLabel, AccountName, AccountDescription, AccountType, Operator, CustomMembers, ValueType, CustomMemberOptions, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "DimChannel": {
+      "rows": 4,
+      "sha256": "ea7eccfd99703b93aa3067dafd36aec2776f713ec72425a3f01f4cd8b45b6033",
+      "raw_columns": "ChannelKey, ChannelLabel, ChannelName, ChannelDescription, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "DimCurrency": {
+      "rows": 28,
+      "sha256": "71d89a84951911db721dc008a558b2d62df39b4b66edb6ed0d82d7873192380f",
+      "raw_columns": "CurrencyKey, CurrencyLabel, CurrencyName, CurrencyDescription, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "DimCustomer": {
+      "rows": 18869,
+      "sha256": "40263d1054c6359f2b562f78be5bca8ea0ec2037396bbdd748bc8be49f014633",
+      "raw_columns": "CustomerKey, GeographyKey, CustomerLabel, Title, FirstName, MiddleName, LastName, NameStyle, BirthDate, MaritalStatus, Suffix, Gender, EmailAddress, YearlyIncome, TotalChildren, NumberChildrenAtHome, Education, Occupation, HouseOwnerFlag, NumberCarsOwned, AddressLine1, AddressLine2, Phone, DateFirstPurchase, CustomerType, CompanyName, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "DimDate": {
+      "rows": 2556,
+      "sha256": "4712e90eea2060f7a79d9b7dc533e1f30533da7d9ab5d20f96e3691a51137fce",
+      "raw_columns": "Datekey, FullDateLabel, DateDescription, CalendarYear, CalendarYearLabel, CalendarHalfYear, CalendarHalfYearLabel, CalendarQuarter, CalendarQuarterLabel, CalendarMonth, CalendarMonthLabel, CalendarWeek, CalendarWeekLabel, CalendarDayOfWeek, CalendarDayOfWeekLabel, FiscalYear, FiscalYearLabel, FiscalHalfYear, FiscalHalfYearLabel, FiscalQuarter, FiscalQuarterLabel, FiscalMonth, FiscalMonthLabel, IsWorkDay, IsHoliday, HolidayName, EuropeSeason, NorthAmericaSeason, AsiaSeason"
+    },
+    "DimEmployee": {
+      "rows": 293,
+      "sha256": "89b4c5eeb537757c75953046a9dbb9432c96b72cfff03da14fe96cdbf765db54",
+      "raw_columns": "EmployeeKey, ParentEmployeeKey, FirstName, LastName, MiddleName, Title, HireDate, BirthDate, EmailAddress, Phone, MaritalStatus, EmergencyContactName, EmergencyContactPhone, SalariedFlag, Gender, PayFrequency, BaseRate, VacationHours, CurrentFlag, SalesPersonFlag, DepartmentName, StartDate, EndDate, Status, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "DimEntity": {
+      "rows": 421,
+      "sha256": "19462f890949a8aef22967b0f3ecac2c19bba443bc9bc05dfdcf287a1b0629ca",
+      "raw_columns": "EntityKey, EntityLabel, ParentEntityKey, ParentEntityLabel, EntityName, EntityDescription, EntityType, StartDate, EndDate, Status, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "DimGeography": {
+      "rows": 674,
+      "sha256": "ece8bb47dd533fe6286cd4f2dfd96269bb4ac52058d2cf5ba866985258d02466",
+      "raw_columns": "GeographyKey, GeographyType, ContinentName, CityName, StateProvinceName, RegionCountryName, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "DimMachine": {
+      "rows": 7816,
+      "sha256": "10e96e2a9ff33f23f5d5a6111a0d9fd4ef939b61cd67ccb622483a85ee4baf8f",
+      "raw_columns": "MachineKey, MachineLabel, StoreKey, MachineType, MachineName, MachineDescription, VendorName, MachineOS, MachineSource, MachineHardware, MachineSoftware, Status, ServiceStartDate, DecommissionDate, LastModifiedDate, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "DimOutage": {
+      "rows": 303,
+      "sha256": "790595f044c4ca0b667ac5cd41e2d0953619447aee65058858e20802641d2e9c",
+      "raw_columns": "OutageKey, OutageLabel, OutageName, OutageDescription, OutageType, OutageTypeDescription, OutageSubType, OutageSubTypeDescription, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "DimProduct": {
+      "rows": 2517,
+      "sha256": "dfebd77bbf2cde058871b492d9ed1bb4c433bdc0cf3c7d979ff0af4d35142e22",
+      "raw_columns": "ProductKey, ProductLabel, ProductName, ProductDescription, ProductSubcategoryKey, Manufacturer, BrandName, ClassID, ClassName, StyleID, StyleName, ColorID, ColorName, Size, SizeRange, SizeUnitMeasureID, Weight, WeightUnitMeasureID, UnitOfMeasureID, UnitOfMeasureName, StockTypeID, StockTypeName, UnitCost, UnitPrice, AvailableForSaleDate, StopSaleDate, Status, ImageURL, ProductURL, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "DimProductCategory": {
+      "rows": 8,
+      "sha256": "d5e4a63ba3e450da59594e8bafe26594256bfa5bc416ff0e4c3c75288cd235aa",
+      "raw_columns": "ProductCategoryKey, ProductCategoryLabel, ProductCategoryName, ProductCategoryDescription, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "DimProductSubcategory": {
+      "rows": 44,
+      "sha256": "23832c6b80cfdbbd4c2eb94bf03cc91c62d91e455c7b675ab0f59d37428ef055",
+      "raw_columns": "ProductSubcategoryKey, ProductSubcategoryLabel, ProductSubcategoryName, ProductSubcategoryDescription, ProductCategoryKey, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "DimPromotion": {
+      "rows": 28,
+      "sha256": "c2049ca93f95b5b67d2d449b4a23e53c20138d73a20b49378443e447a59960f1",
+      "raw_columns": "PromotionKey, PromotionLabel, PromotionName, PromotionDescription, DiscountPercent, PromotionType, PromotionCategory, StartDate, EndDate, MinQuantity, MaxQuantity, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "DimSalesTerritory": {
+      "rows": 265,
+      "sha256": "621b2d2bd45f857b4d7c05ef2ae2e9c509375363fdaf78411fd843e20c17509f",
+      "raw_columns": "SalesTerritoryKey, GeographyKey, SalesTerritoryLabel, SalesTerritoryName, SalesTerritoryRegion, SalesTerritoryCountry, SalesTerritoryGroup, SalesTerritoryLevel, SalesTerritoryManager, StartDate, EndDate, Status, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "DimScenario": {
+      "rows": 3,
+      "sha256": "f297c8759ca1905c7edf566dfeb553fb676eb3fe6872115453bfec85b657f8b2",
+      "raw_columns": "ScenarioKey, ScenarioLabel, ScenarioName, ScenarioDescription, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "DimStore": {
+      "rows": 306,
+      "sha256": "3ae5d38e036477b624b546c0d04abc06a20b1927c296aa9f8914817e245b2aa6",
+      "raw_columns": "StoreKey, GeographyKey, StoreManager, StoreType, StoreName, StoreDescription, Status, OpenDate, CloseDate, EntityKey, ZipCode, ZipCodeExtension, StorePhone, StoreFax, AddressLine1, AddressLine2, CloseReason, EmployeeCount, SellingAreaSize, LastRemodelDate, GeoLocation, Geometry, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "FactExchangeRate": {
+      "rows": 773,
+      "sha256": "1f8aad107e7eda62589f115bba1a6f28c6c036f957caa0ae25d6c188350570c8",
+      "raw_columns": "ExchangeRateKey, CurrencyKey, DateKey, AverageRate, EndOfDayRate, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "FactITMachine": {
+      "rows": 23283,
+      "sha256": "5d4f7e93661234ed9db23397c7db8aac59e9336a651bc5c4091998cc50248b63",
+      "raw_columns": "ITMachinekey, MachineKey, Datekey, CostAmount, CostType, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "FactITSLA": {
+      "rows": 4925,
+      "sha256": "5e3596826cc67c91e18f088d9d6e7c7dab2b38161f5d597a3a4e42ac28d9f005",
+      "raw_columns": "ITSLAkey, DateKey, StoreKey, MachineKey, OutageKey, OutageStartTime, OutageEndTime, DownTime, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "FactInventory": {
+      "rows": 8013099,
+      "sha256": "b91aa771c2b37cec7b0a535cedf62ec5457771f45bebe688830d680848f74d83",
+      "raw_columns": "InventoryKey, DateKey, StoreKey, ProductKey, CurrencyKey, OnHandQuantity, OnOrderQuantity, SafetyStockQuantity, UnitCost, DaysInStock, MinDayInStock, MaxDayInStock, Aging, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "FactOnlineSales": {
+      "rows": 12627608,
+      "sha256": "2e2bfd714d32eff50f61c6ec3bb74296130349a296d12c4d6585a7de851211e0",
+      "raw_columns": "OnlineSalesKey, DateKey, StoreKey, ProductKey, PromotionKey, CurrencyKey, CustomerKey, SalesOrderNumber, SalesOrderLineNumber, SalesQuantity, SalesAmount, ReturnQuantity, ReturnAmount, DiscountQuantity, DiscountAmount, TotalCost, UnitCost, UnitPrice, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "FactSales": {
+      "rows": 3406089,
+      "sha256": "0e57904da6ac47c9a5f1ff573361bce581f27dd0e7e079d2a1ec71915baaa43a",
+      "raw_columns": "SalesKey, DateKey, channelKey, StoreKey, ProductKey, PromotionKey, CurrencyKey, UnitCost, UnitPrice, SalesQuantity, ReturnQuantity, ReturnAmount, DiscountQuantity, DiscountAmount, TotalCost, SalesAmount, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "FactSalesQuota": {
+      "rows": 7465911,
+      "sha256": "3a9a3ec194f6e7793179cd19ab810252ceb9abe917bf62f5a2e510dc5be02e88",
+      "raw_columns": "SalesQuotaKey, ChannelKey, StoreKey, ProductKey, DateKey, CurrencyKey, ScenarioKey, SalesQuantityQuota, SalesAmountQuota, GrossMarginQuota, ETLLoadID, LoadDate, UpdateDate"
+    },
+    "FactStrategyPlan": {
+      "rows": 2750628,
+      "sha256": "e8e23be17e56f270f0d2c266c25a01910ee0a2989538afd761aea9a5152a9074",
+      "raw_columns": "StrategyPlanKey, Datekey, EntityKey, ScenarioKey, AccountKey, CurrencyKey, ProductCategoryKey, Amount, ETLLoadID, LoadDate, UpdateDate"
+    }
+  }
+}
