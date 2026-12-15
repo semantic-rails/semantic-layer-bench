@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+work/
+.DS_Store
+*.duckdb
+*.duckdb.wal
+*.jsonl
+*.zip
+agent/
+evaluator/
